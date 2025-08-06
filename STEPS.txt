@@ -1,0 +1,68 @@
+
+
+---
+
+### ✅ **K-Means Algorithm Steps (Without Code)**
+
+---
+
+### 1. **Collect and Prepare Data**
+
+* Create or collect a dataset with numerical features.
+* Ensure data is cleaned (no missing values) and optionally normalized.
+
+---
+
+### 2. **Choose the Number of Clusters (K)**
+
+* Decide how many clusters you want to divide the data into.
+* This is a user-defined value (you set the value of **K**).
+
+---
+
+### 3. **Initialize Cluster Centroids**
+
+* Randomly select **K data points** as the initial centroids (center of each cluster).
+
+---
+
+### 4. **Assign Each Point to the Nearest Cluster**
+
+* For every data point, calculate the distance (usually Euclidean) to each centroid.
+* Assign the point to the cluster with the **nearest** centroid.
+
+---
+
+### 5. **Update the Centroids**
+
+* For each cluster, compute the **new centroid** by averaging the positions of all the points assigned to that cluster.
+
+---
+
+### 6. **Repeat Steps 4 and 5**
+
+* Reassign all data points to the nearest updated centroid.
+* Recalculate centroids again.
+* Repeat this process until the **centroids no longer change significantly** (convergence) or a **maximum number of iterations** is reached.
+
+---
+
+### 7. **Final Output**
+
+* Each data point now has a **cluster label** (e.g., Cluster 0, Cluster 1, etc.).
+* The algorithm returns:
+
+  * The final **cluster labels** for each data point
+  * The final **centroid positions**
+
+---
+
+### 🧠 Optional Step: Evaluate Clustering (if needed)
+
+* Use techniques like the **Elbow Method** or **Silhouette Score** to:
+
+  * Choose the optimal number of clusters (K)
+  * Evaluate how well the clusters are formed
+
+---
+
